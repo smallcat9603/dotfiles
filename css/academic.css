@@ -235,3 +235,66 @@ section.cards table tbody tr:last-child:not(:first-child) td {
   padding-top: 0.45em;
   padding-bottom: 0.45em;
 }
+
+/* presenter: on the title slide, write the presenter's name in bold (**name**); it is underlined */
+section.lead p strong {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+/* outline: <!-- _class: outline at3 --> on a slide that repeats the contents table at the start
+   of chapter 3. Finished chapters are dimmed, the current one is bold on a light-grey row with a
+   maroon left rule, later ones keep the normal weight. Rows = chapters, at2 ... at12. */
+section.outline table td {
+  padding: 0.62em 0.7em;
+}
+section.outline table td:nth-child(2) {
+  white-space: nowrap;
+}
+section.outline table td,
+section.outline table td:first-child,
+section.outline table tbody tr:nth-child(even) td,
+section.outline table tbody tr:nth-child(odd) td {
+  background: #fff;
+  color: #555;
+  font-weight: 400;
+}
+section.outline.at2 table tbody tr:nth-child(-n+1) td { color: #b8b8b8; }
+section.outline.at3 table tbody tr:nth-child(-n+2) td { color: #b8b8b8; }
+section.outline.at4 table tbody tr:nth-child(-n+3) td { color: #b8b8b8; }
+section.outline.at5 table tbody tr:nth-child(-n+4) td { color: #b8b8b8; }
+section.outline.at6 table tbody tr:nth-child(-n+5) td { color: #b8b8b8; }
+section.outline.at7 table tbody tr:nth-child(-n+6) td { color: #b8b8b8; }
+section.outline.at8 table tbody tr:nth-child(-n+7) td { color: #b8b8b8; }
+section.outline.at9 table tbody tr:nth-child(-n+8) td { color: #b8b8b8; }
+section.outline.at10 table tbody tr:nth-child(-n+9) td { color: #b8b8b8; }
+section.outline.at11 table tbody tr:nth-child(-n+10) td { color: #b8b8b8; }
+section.outline.at12 table tbody tr:nth-child(-n+11) td { color: #b8b8b8; }
+section.outline.at2 table tbody tr:nth-child(2) td,
+section.outline.at3 table tbody tr:nth-child(3) td,
+section.outline.at4 table tbody tr:nth-child(4) td,
+section.outline.at5 table tbody tr:nth-child(5) td,
+section.outline.at6 table tbody tr:nth-child(6) td,
+section.outline.at7 table tbody tr:nth-child(7) td,
+section.outline.at8 table tbody tr:nth-child(8) td,
+section.outline.at9 table tbody tr:nth-child(9) td,
+section.outline.at10 table tbody tr:nth-child(10) td,
+section.outline.at11 table tbody tr:nth-child(11) td,
+section.outline.at12 table tbody tr:nth-child(12) td {
+  color: #111;
+  font-weight: 700;
+  background: #e6e8eb;
+}
+section.outline.at2 table tbody tr:nth-child(2) td:first-child,
+section.outline.at3 table tbody tr:nth-child(3) td:first-child,
+section.outline.at4 table tbody tr:nth-child(4) td:first-child,
+section.outline.at5 table tbody tr:nth-child(5) td:first-child,
+section.outline.at6 table tbody tr:nth-child(6) td:first-child,
+section.outline.at7 table tbody tr:nth-child(7) td:first-child,
+section.outline.at8 table tbody tr:nth-child(8) td:first-child,
+section.outline.at9 table tbody tr:nth-child(9) td:first-child,
+section.outline.at10 table tbody tr:nth-child(10) td:first-child,
+section.outline.at11 table tbody tr:nth-child(11) td:first-child,
+section.outline.at12 table tbody tr:nth-child(12) td:first-child {
+  box-shadow: inset 7px 0 0 var(--color-highlight);
+}
