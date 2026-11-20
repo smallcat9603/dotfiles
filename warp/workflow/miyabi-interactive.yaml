@@ -1,0 +1,15 @@
+---
+name: "Miyabi: Interactive job (qsub -I)"
+command: "qsub -I -l select=1 -W group_list={{group}} -q interact-c -l walltime=02:00:00"
+description: >-
+  Miyabi-C のインタラクティブキュー（interact-c）で計算ノードを 1 ノード・最大 2 時間確保し、
+  そのノード上で直接作業する。Miyabi のログインノードにログインした状態で実行する。
+tags: ["miyabi", "hpc", "qsub", "interactive"]
+arguments:
+  - name: group
+    arg_type: Enum
+    enum_name: Miyabi group
+    enum_variants: ["ge75", "z30130"]
+    description: 課金グループ（-W group_list）
+    default_value: ge75
+shells: []
