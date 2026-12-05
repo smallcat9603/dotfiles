@@ -9,7 +9,7 @@ arguments:
   - name: group
     arg_type: Enum
     enum_name: Miyabi group
-    enum_variants: ["ge75", "z30130"]
+    enum_variants: ["ge75", "gz00"]
     description: 課金グループ（-W group_list）
     default_value: ge75
 shells: []

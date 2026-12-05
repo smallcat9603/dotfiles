@@ -1,0 +1,15 @@
+---
+name: "mdx: Mount Miyabi /work (sshfs)"
+command: "sshfs miyabi-c.jcahpc.jp:/work/{{group}}/q25033 /work/{{group}}/q25033 -o IdentityFile=~/.ssh/id_rsa_hu,ServerAliveInterval=60"
+description: >-
+  mdx 上で Miyabi の作業ディレクトリ /work/<グループ>/q25033 を sshfs で同じパスにマウントする。
+  マウント先ディレクトリは事前に存在している必要がある。
+tags: ["mdx", "miyabi", "sshfs", "mount"]
+arguments:
+  - name: group
+    arg_type: Enum
+    enum_name: Miyabi group (mount)
+    enum_variants: ["ge75", "gz00"]
+    description: グループ（リモート・マウント先の両方のパスに使用）
+    default_value: ge75
+shells: []
