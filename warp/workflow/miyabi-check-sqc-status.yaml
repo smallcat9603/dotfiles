@@ -1,0 +1,13 @@
+---
+name: "Miyabi: Check SQC server connectivity"
+command: |-
+  for hp in 10.132.0.10:30001 10.132.0.10:30011 10.132.0.11:30001; do
+    nc -zv -w 5 "${hp%:*}" "${hp#*:}" && echo "=> OK  $hp" || echo "=> NG  $hp"
+  done
+description: >-
+  Miyabi の計算ノードから SQC サーバ（3 つのホスト:ポート）へ TCP 接続できるかを確認し、
+  各宛先ごとに OK / NG を表示する（タイムアウト 5 秒）。
+  計算ノード上で実行すること（例：「Miyabi: Interactive job」で入った後）。
+tags: ["miyabi", "hpc", "sqc", "network", "check"]
+arguments: []
+shells: ["bash", "zsh"]
