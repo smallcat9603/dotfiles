@@ -16,6 +16,7 @@ This repo contains my personal **windows** system setups and settings.
 * Discord: https://discord.com/download
 * Amphetamine: https://apps.microsoft.com/detail/9nblggh4whsp?hl=ja-JP&gl=US
 * AINOTE: https://iflytek.co.jp/pages/download
+* UU: https://uuyc.163.com/
 ### Development
 * GitHub Desktop: https://desktop.github.com/
 * Visual Studio Code: https://code.visualstudio.com/download 
