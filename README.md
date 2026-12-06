@@ -96,6 +96,7 @@ This repo contains my personal **macOS** system dotfiles and settings.
 * ChatGPT: https://openai.com/chatgpt/mac/
 * Zoom: https://zoom.us/download?os=mac
 * AINOTE: https://iflytek.co.jp/pages/download
+* UU: https://uuyc.163.com/
 ### Office
 * ~~https://www.youtube.com/watch?annotation_id=annotation_723152549&feature=iv&src_vid=G5wmKxP4R_s&v=iiTMOtzXtMQ~~
 * Install: https://m365.cloud.microsoft/apps/?auth=2&redirfrom=CsrToSSR
