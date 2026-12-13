@@ -1,0 +1,11 @@
+---
+name: "SSH: ROQUO"
+command: "ssh login.roquo.qc.r-ccs.riken.jp -l {{username}} -i ~/.ssh/id_rsa_hu"
+description: 理研 R-CCS の新しい量子計算システム ROQUO のログインノードに SSH 接続する。
+tags: ["ssh", "hpc", "roquo", "quantum"]
+arguments:
+  - name: username
+    arg_type: Text
+    description: ユーザー名
+    default_value: q0000029
+shells: []
