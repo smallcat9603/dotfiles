@@ -298,3 +298,39 @@ section.outline.at11 table tbody tr:nth-child(11) td:first-child,
 section.outline.at12 table tbody tr:nth-child(12) td:first-child {
   box-shadow: inset 7px 0 0 var(--color-highlight);
 }
+
+/* ---- 2026-12-17 standard deck style (REPORT.md §3 "Text levels and sizes"; moved from per-deck style blocks).
+   Older decks written before this date may overflow; accepted by the author 2026-12-17. ---- */
+
+section { padding-bottom: 46px; line-height: 1.5; }
+section:not(.lead) { display: flex; flex-direction: column; justify-content: flex-start; }
+section p { margin: 0 0 0.4em; }
+section ul, section ol { margin: 0 0 0.4em; padding-left: 1.2em; }
+section li { margin: 0.14em 0; }
+section li::marker { color: var(--color-highlight); font-weight: 700; }
+section h3 { color: #222; font-size: 1em; line-height: 1.3;
+             margin: 0.45em 0 0.25em; padding-left: 0.5em; border-left: 6px solid var(--color-highlight); }
+section strong { color: #111; }
+section img[alt~="center"] { margin-bottom: 6px; }
+section pre { margin: 0.2em 0 0.45em; }
+section pre code { line-height: 1.4; }
+header { font-size: 26px; }
+
+/* tables, key message (h4) */
+section table { font-size: 23px; line-height: 1.4; margin: 0.2em 0 0.55em; }
+section table thead th { padding: 0.42em 0.7em; }
+section table td { padding: 0.4em 0.7em; }
+section table thead th, section table td:first-child { white-space: nowrap; }
+section.cards table thead th, section.cards table td:first-child { white-space: normal; }
+section:not(.lead) h4 { margin-top: auto; padding: 0.5em 0.9em; }
+
+/* density classes: default (body 26, code 22, table 23) / dense (22, 19, 20) / figure (body 23) */
+section.dense            { font-size: 22px; }
+section.dense table      { font-size: 20px; }
+section.dense pre code   { font-size: 19px; }
+section.figure           { font-size: 23px; }
+
+/* shot: a slide holding only an annotated screenshot */
+section.shot { padding-top: 74px; padding-bottom: 6px; }
+
+footer { font-size: 13px; color: #777; }
